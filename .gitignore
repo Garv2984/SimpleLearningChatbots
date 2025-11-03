@@ -1,0 +1,15 @@
+# Ignore environment files
+.env
+cenv/
+venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
